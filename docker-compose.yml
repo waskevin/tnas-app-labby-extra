@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/samuelloranger/labby:1.13.0
+    ports:
+      - "8080"
+    volumes:
+      - ./app-data:/app/config
+    restart: unless-stopped
