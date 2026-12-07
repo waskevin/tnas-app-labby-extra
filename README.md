@@ -10,3 +10,5 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - ARM64 runtime evidence: `publish/extra100-labby-runtime-arm64-20261204-fixed.json`
 - ARM64 screenshot: `precheck-screenshots/extra100/labby/arm64/runtime-fixed.png`
 - The ARM fixture pre-created `/app/config` with uid 999 ownership so SQLite could initialize. An install-time ownership strategy is still required before official submission.
+- App IDs: `labby-extra-tnas`, `labby-extra-tnas-arm64`
+- Package version: `1.0.1`
